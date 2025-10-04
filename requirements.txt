@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+motor
+python-dotenv
+python-jose[cryptography]
+passlib[bcrypt]
+pydantic[email]
+argon2-cffi
+jinja2
+apscheduler
